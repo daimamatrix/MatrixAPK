@@ -116,6 +116,21 @@
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
+  "woli_com.woli.farm.media": {
+    "apk_size_bytes": 129797960,
+    "apk_md5": "f85760e5a10e10db577c591abbfb6135",
+    "version_name": "26.11.28",
+    "version_code": 202611260,
+    "application_id": "com.woli.farm.media",
+    "download_urls": [
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/13/202611260.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli-v26.11.28-202611260/woli_com.woli.farm.media_v26.11.28_202611260.apk"
+    ],
+    "store_url": "",
+    "release_notes": "###更新\n\n-首次发布，欢迎体验",
+    "minimum_version_name": "",
+    "minimum_version_code": 0
+  },
   "yunxiaohui_com.yunxiaohui.app": {
     "apk_size_bytes": 130676872,
     "apk_md5": "0c6c281ac78138a32eaa00c0f4e47bce",
