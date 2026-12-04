@@ -132,17 +132,17 @@
     "minimum_version_code": 0
   },
   "yunxiaohui_com.yunxiaohui.app": {
-    "apk_size_bytes": 130676872,
-    "apk_md5": "0c6c281ac78138a32eaa00c0f4e47bce",
-    "version_name": "26.11.28",
-    "version_code": 202611260,
+    "apk_size_bytes": 158336598,
+    "apk_md5": "78aa8fb105592201fee69a6dc6cb13ac",
+    "version_name": "26.12.01",
+    "version_code": 202612010,
     "application_id": "com.yunxiaohui.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202611260.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.11.28-202611260/yunxiaohui_com.yunxiaohui.app_v26.11.28_202611260.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612010.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.01-202612010/yunxiaohui_com.yunxiaohui.app_v26.12.01_202612010.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n\n- 智能体对话新增「AI 电话」快捷入口。\n- 智能体初始化以及交互、稳定行优化。\n- 修复其他已知问题。",
+    "release_notes": "## 更新日志\n\n- 数字人记忆功能完善，对话页面优化。\n- 剪辑师支持用图片制作视频，AI 云创可混合导入图片和视频，每个作品最多支持 16 个分镜，并改善了部分视频的导入兼容性。\n- 剪辑师更新品牌专区和涨粉课程，可使用品牌模板生成视频，也可粘贴分享链接提取所支持的视频、图片和文案。\n- 单聊和群聊均可举报，在聊天详情中选择「举报房间」即可提交。\n- 稳定性优化。",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   }
