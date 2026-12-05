@@ -73,16 +73,16 @@
     "minimum_version_code": 0
   },
   "storecn_com.daima.im.ai": {
-    "apk_size_bytes": 109194023,
-    "apk_md5": "ca03bb85cf7562a899c9acb60db5a86e",
-    "version_name": "26.11.12",
-    "version_code": 202611120,
+    "apk_size_bytes": 102832875,
+    "apk_md5": "644ff5d1ea5b6b012c1fa5c498876c7c",
+    "version_name": "26.12.02",
+    "version_code": 202612020,
     "application_id": "com.daima.im.ai",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/10/202611120.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/10/202612020.apk"
     ],
     "store_url": "",
-    "release_notes": "国内应用市场版本发布",
+    "release_notes": "- 本次更新后，当前版本将下架本地数字人功能。其他数字人和功能均可正常使用。\n  - 如需继续使用本地数字人，请前往[呆马OS官网](https://www.nxnos.com/#/download)下载安装呆马OS。\n  - 优化音视频通话的接听、小窗和多人画面体验，新增会议室投屏，支持断线自动重连。\n  - 优化聊天语音录制和转写，发送文字时增加内容检测，完善房间举报和诊断日志反馈。\n  - 新增首页工作台，优化应用搜索和最近使用。妙记支持录音转写、会议纪要和内容转\n    发。\n  - 完善「我的权益」、套餐激活和充值流程，新增推荐人绑定与兑换码入口，修复推荐人\n    查询异常。\n  - 优化剪辑师的视频预览、背景音乐和字幕处理，修复部分页面卡顿。\n  - 呆马渠道移除旧版存储读取权限，减少应用所需权限。",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
