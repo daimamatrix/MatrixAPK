@@ -15,17 +15,17 @@
     "minimum_version_code": 202608050
   },
   "daimaos_com.dm.nxnos": {
-    "apk_size_bytes": 129744469,
-    "apk_md5": "f753276a730d14615347d8e958f2656b",
-    "version_name": "26.11.25",
-    "version_code": 202611250,
+    "apk_size_bytes": 157755055,
+    "apk_md5": "bd64c883fccbf7d01e5b789e5d10794b",
+    "version_name": "26.12.04",
+    "version_code": 202612040,
     "application_id": "com.dm.nxnos",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/11/202611250.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos-v26.11.25-202611250/daimaos_com.dm.nxnos_v26.11.25_202611250.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/11/202612040.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos-v26.12.04-202612040/daimaos_com.dm.nxnos_v26.12.04_202612040.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n呆马OS 正式发布。",
+    "release_notes": "## 更新日志\n\n- 数字人优化初始化流程以及记忆，对话页面增加AI打电话。\n- 完善数字人商店的购买与上架流程。\n- 优化聊天内容检测与举报反馈功能。\n- 修复已知问题，提升使用体验。",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   },
