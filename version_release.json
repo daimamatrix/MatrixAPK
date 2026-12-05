@@ -25,7 +25,7 @@
       "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos-v26.12.04-202612040/daimaos_com.dm.nxnos_v26.12.04_202612040.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n\n- 数字人优化初始化流程以及记忆，对话页面增加AI打电话。\n- 完善数字人商店的购买与上架流程。\n- 优化聊天内容检测与举报反馈功能。\n- 修复已知问题，提升使用体验。",
+    "release_notes": "## 更新日志\n- 本地数字人-呆马功能暂不支持鸿蒙系统的手机\n- 本地数字人优化初始化流程以及记忆，对话页面增加AI打电话。\n- 完善数字人商店的购买与上架流程。\n- 优化聊天内容检测与举报反馈功能。\n- 修复已知问题，提升使用体验。",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   },
