@@ -1,16 +1,16 @@
 {
   "daima_com.daima.im.ai": {
-    "apk_size_bytes": 109201363,
-    "apk_md5": "d5004eb67be191bdff86bf0bdfc2ca52",
-    "version_name": "26.11.12",
-    "version_code": 202611120,
+    "apk_size_bytes": 102832767,
+    "apk_md5": "b3e8556d22b2b09c4ee60aa5242b936b",
+    "version_name": "26.12.02",
+    "version_code": 202612020,
     "application_id": "com.daima.im.ai",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/1/202611120.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima-v26.11.12-202611120/daima_com.daima.im.ai_v26.11.12_202611120.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/1/202612020.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima-v26.12.02-202612020/daima_com.daima.im.ai_v26.12.02_202612020.apk"
     ],
     "store_url": "",
-    "release_notes": "### 更新日志\n\n- 增加智能体的支持，可以在手机上直接运行智能体。支持商店下载和切换\n- 新增“小助理”，可直接开启 AI 对话。\n- 增加手动混剪功能\n- 支持长按选取聊天文字\n- 聊天中的会议消息支持直接播放原声，并可查看详情、定位会议记录和回放。\n- 修复部分登录、重新登录及进入智能体对话时的异常，提升使用稳定性",
+    "release_notes": "- 本次更新后，当前版本将下架本地数字人功能。其他数字人和功能均可正常使用。\n  - 如需继续使用本地数字人，请前往[呆马OS官网](https://www.nxnos.com/#/download)下载安装呆马OS。\n  - 优化音视频通话的接听、小窗和多人画面体验，新增会议室投屏，支持断线自动重连。\n  - 优化聊天语音录制和转写，发送文字时增加内容检测，完善房间举报和诊断日志反馈。\n  - 新增首页工作台，优化应用搜索和最近使用。妙记支持录音转写、会议纪要和内容转\n    发。\n  - 完善「我的权益」、套餐激活和充值流程，新增推荐人绑定与兑换码入口，修复推荐人\n    查询异常。\n  - 优化剪辑师的视频预览、背景音乐和字幕处理，修复部分页面卡顿。\n  - 呆马渠道移除旧版存储读取权限，减少应用所需权限。",
     "minimum_version_name": "26.08.5",
     "minimum_version_code": 202608050
   },
