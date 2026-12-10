@@ -72,6 +72,21 @@
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
+  "senge_com.senge.app": {
+    "apk_size_bytes": 158086824,
+    "apk_md5": "f6557e0e6f7f416c8d4b203786f4dd71",
+    "version_name": "26.12.11",
+    "version_code": 202612110,
+    "application_id": "com.senge.app",
+    "download_urls": [
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612110.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.11-202612110/senge_com.senge.app_v26.12.11_202612110.apk"
+    ],
+    "store_url": "",
+    "release_notes": "### 更新\n\n-首次发布，欢迎体验",
+    "minimum_version_name": "",
+    "minimum_version_code": 0
+  },
   "storecn_com.daima.im.ai": {
     "apk_size_bytes": 102832875,
     "apk_md5": "644ff5d1ea5b6b012c1fa5c498876c7c",
