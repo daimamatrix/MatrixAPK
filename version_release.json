@@ -147,17 +147,17 @@
     "minimum_version_code": 0
   },
   "yunxiaohui_com.yunxiaohui.app": {
-    "apk_size_bytes": 158791250,
-    "apk_md5": "630646420a543ee0748e63d654c74456",
-    "version_name": "26.12.07",
-    "version_code": 202612070,
+    "apk_size_bytes": 131998419,
+    "apk_md5": "ffdc9ac017ddf6726845487266ba695a",
+    "version_name": "26.12.18",
+    "version_code": 202612180,
     "application_id": "com.yunxiaohui.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612070.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.07-202612070/yunxiaohui_com.yunxiaohui.app_v26.12.07_202612070.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612180.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.18-202612180/yunxiaohui_com.yunxiaohui.app_v26.12.18_202612180.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志：\n\n- 聊天文字发送前会检测敏感词，命中后可修改再发送。\n- 剪辑师新增素材库和「账号搭建提现」课程，视频支持全屏播放和下载到相册。\n- 剪辑师的 AI 改写、口播生成和试听新增敏感词提示，口播文案会高亮命中的词。\n- 修复其他已知问题",
+    "release_notes": "## 更新日志\n\n- 剪辑师新增素材库，优化爆款视频浏览与搜索体验\n- 新增积分包月套餐\n- 我的权益支持使用体验码、激活码及 AI 电话分钟充值\n- 优化智能体对话、语音输入及媒体发布体验\n- 修复已知问题",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   }
