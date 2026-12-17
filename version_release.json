@@ -147,17 +147,17 @@
     "minimum_version_code": 0
   },
   "yunxiaohui_com.yunxiaohui.app": {
-    "apk_size_bytes": 132116786,
-    "apk_md5": "7416ef6580560ff79aeea01876c7d100",
-    "version_name": "26.12.26",
-    "version_code": 202612260,
+    "apk_size_bytes": 132113174,
+    "apk_md5": "c29726eb2f30b8a31b58826aa9bed81b",
+    "version_name": "26.12.27",
+    "version_code": 202612270,
     "application_id": "com.yunxiaohui.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612260.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.26-202612260/yunxiaohui_com.yunxiaohui.app_v26.12.26_202612260.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612270.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.27-202612270/yunxiaohui_com.yunxiaohui.app_v26.12.27_202612270.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n\n- 新增质押兑换码功能，可在「我的权益」中查看、复制兑换码及查询使用情况。\n- 支持聊天语音转文字，查看消息更方便。\n- 群聊分享链接升级为群聊名片。\n- 优化数字人对话体验，修复部分已知问题。",
+    "release_notes": "###更新\n\n-优化剪辑师AI改写功能",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   }
