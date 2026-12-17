@@ -73,17 +73,17 @@
     "minimum_version_code": 0
   },
   "senge_com.senge.app": {
-    "apk_size_bytes": 131358544,
-    "apk_md5": "b8777e55530f431b750a331cf4f6e8c6",
-    "version_name": "26.12.21",
-    "version_code": 202612210,
+    "apk_size_bytes": 131403848,
+    "apk_md5": "fa374606372e4ad8fc58048ff04737c6",
+    "version_name": "26.12.27",
+    "version_code": 202612270,
     "application_id": "com.senge.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612210.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.21-202612210/senge_com.senge.app_v26.12.21_202612210.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612270.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.27-202612270/senge_com.senge.app_v26.12.27_202612270.apk"
     ],
     "store_url": "",
-    "release_notes": "### 更新\n\n- 优化小红书等平台文章视频发布\n- 工作台新增剪辑师和拓客入口，拓客在定位关闭时会提示开启。\n- 剪辑师新增「素材库」和「爆款视频」，优化生成和下载次数不足时的充值提示。\n- 聊天支持语音转文字、两分钟内撤回消息，分享群聊时显示群名片。\n- 智能体支持授权后发送短信，优化模型思考档位和对话欢迎页。",
+    "release_notes": "## 更新日志\n\n- 新增质押兑换码功能，可在「我的权益」中查看、复制兑换码及查询使用情况。\n- 支持聊天语音转文字，查看消息更方便。\n- 群聊分享链接升级为群聊名片。\n- 优化数字人对话体验，修复部分已知问题。",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
