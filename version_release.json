@@ -73,17 +73,17 @@
     "minimum_version_code": 0
   },
   "senge_com.senge.app": {
-    "apk_size_bytes": 131403848,
-    "apk_md5": "fa374606372e4ad8fc58048ff04737c6",
-    "version_name": "26.12.27",
-    "version_code": 202612270,
+    "apk_size_bytes": 131432396,
+    "apk_md5": "b1eff72c054828e5f4dcd87f2e47390c",
+    "version_name": "26.12.30",
+    "version_code": 202612300,
     "application_id": "com.senge.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612270.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.27-202612270/senge_com.senge.app_v26.12.27_202612270.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612300.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.30-202612300/senge_com.senge.app_v26.12.30_202612300.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n\n- 新增质押兑换码功能，可在「我的权益」中查看、复制兑换码及查询使用情况。\n- 支持聊天语音转文字，查看消息更方便。\n- 群聊分享链接升级为群聊名片。\n- 优化数字人对话体验，修复部分已知问题。",
+    "release_notes": "## 更新日志\n\n- 修复一些场景出现模型请求错误的情况。\n- 数字人回复效果优化。\n- 剪辑师提取视频文案时支持自动纠错。\n- 新增来电提醒设置入口，方便调整通知方式",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
