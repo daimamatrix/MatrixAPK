@@ -116,6 +116,21 @@
     "minimum_version_name": "26.08.110",
     "minimum_version_code": 152
   },
+  "woli2_com.woli.farm.im": {
+    "apk_size_bytes": 131144658,
+    "apk_md5": "74570d191b800e3d0269d7c3a9b4bc43",
+    "version_name": "26.12.31",
+    "version_code": 202612310,
+    "application_id": "com.woli.farm.im",
+    "download_urls": [
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/15/202612310.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli2-v26.12.31-202612310/woli2_com.woli.farm.im_v26.12.31_202612310.apk"
+    ],
+    "store_url": "",
+    "release_notes": "### 更新\n\n- 同步最新修改，优化已知问题",
+    "minimum_version_name": "",
+    "minimum_version_code": 0
+  },
   "woli_com.woli.farm.im": {
     "apk_size_bytes": 221237995,
     "apk_md5": "fa377c5feecc7dfded5a37d94d4b10b6",
