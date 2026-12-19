@@ -73,17 +73,17 @@
     "minimum_version_code": 0
   },
   "senge_com.senge.app": {
-    "apk_size_bytes": 131432396,
-    "apk_md5": "b1eff72c054828e5f4dcd87f2e47390c",
-    "version_name": "26.12.30",
-    "version_code": 202612300,
+    "apk_size_bytes": 131434688,
+    "apk_md5": "6e1f6da3852dcb08bd7cfad033e46fd5",
+    "version_name": "26.12.31",
+    "version_code": 202612310,
     "application_id": "com.senge.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612300.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.30-202612300/senge_com.senge.app_v26.12.30_202612300.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/14/202612310.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/senge-v26.12.31-202612310/senge_com.senge.app_v26.12.31_202612310.apk"
     ],
     "store_url": "",
-    "release_notes": "## 更新日志\n\n- 修复一些场景出现模型请求错误的情况。\n- 数字人回复效果优化。\n- 剪辑师提取视频文案时支持自动纠错。\n- 新增来电提醒设置入口，方便调整通知方式",
+    "release_notes": "### 更新日志\n\n- 修复拓客定位功能",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
