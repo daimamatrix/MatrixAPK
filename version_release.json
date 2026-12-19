@@ -162,17 +162,17 @@
     "minimum_version_code": 0
   },
   "yunxiaohui_com.yunxiaohui.app": {
-    "apk_size_bytes": 132113174,
-    "apk_md5": "c29726eb2f30b8a31b58826aa9bed81b",
-    "version_name": "26.12.27",
-    "version_code": 202612270,
+    "apk_size_bytes": 132167546,
+    "apk_md5": "018982baa6dc1b76b475972c4a75a6d7",
+    "version_name": "26.12.31",
+    "version_code": 202612310,
     "application_id": "com.yunxiaohui.app",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612270.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.27-202612270/yunxiaohui_com.yunxiaohui.app_v26.12.27_202612270.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/8/202612310.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/yunxiaohui-v26.12.31-202612310/yunxiaohui_com.yunxiaohui.app_v26.12.31_202612310.apk"
     ],
     "store_url": "",
-    "release_notes": "### 更新\n\n- 优化剪辑师AI改写功能",
+    "release_notes": "### 更新日志\n\n- 修复一些场景出现模型请求错误的情况。\n- 数字人回复效果优化。\n- 剪辑师提取视频文案时支持自动纠错。\n- 新增来电提醒设置入口，方便调整通知方式",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   }
