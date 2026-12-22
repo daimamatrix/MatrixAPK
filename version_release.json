@@ -1,5 +1,6 @@
 {
   "daima_com.daima.im.ai": {
+    "app_id": 1,
     "apk_size_bytes": 72583043,
     "apk_md5": "a1edd457d7c46842ae53623db976685c",
     "version_name": "26.12.09",
@@ -15,6 +16,7 @@
     "minimum_version_code": 202608050
   },
   "daimaos_com.dm.nxnos": {
+    "app_id": 11,
     "apk_size_bytes": 131454206,
     "apk_md5": "2aaa3097a1f56735ec57125efc2274d6",
     "version_name": "26.12.31",
@@ -30,6 +32,7 @@
     "minimum_version_code": 202611250
   },
   "daimatv_com.daima.im.ai": {
+    "app_id": 7,
     "apk_size_bytes": 229685692,
     "apk_md5": "5a1d5d16bb37facb40ce32118b283541",
     "version_name": "26.09.22",
@@ -44,6 +47,7 @@
     "minimum_version_code": 0
   },
   "daimazat_com.daima.im.zat": {
+    "app_id": 9,
     "apk_size_bytes": 102832859,
     "apk_md5": "154f6090b85957fdf07d3757f35e21aa",
     "version_name": "26.12.02",
@@ -58,6 +62,7 @@
     "minimum_version_code": 0
   },
   "hk_com.daima.im.ai": {
+    "app_id": 4,
     "apk_size_bytes": 232095724,
     "apk_md5": "8c9f00fa47a88b06f88b2d009e4efdba",
     "version_name": "26.10.15",
@@ -73,6 +78,7 @@
     "minimum_version_code": 0
   },
   "senge_com.senge.app": {
+    "app_id": 14,
     "apk_size_bytes": 131434688,
     "apk_md5": "6e1f6da3852dcb08bd7cfad033e46fd5",
     "version_name": "26.12.31",
@@ -88,6 +94,7 @@
     "minimum_version_code": 0
   },
   "storecn_com.daima.im.ai": {
+    "app_id": 10,
     "apk_size_bytes": 102832875,
     "apk_md5": "644ff5d1ea5b6b012c1fa5c498876c7c",
     "version_name": "26.12.02",
@@ -102,6 +109,7 @@
     "minimum_version_code": 0
   },
   "wear_com.daima.wear.ai": {
+    "app_id": 5,
     "apk_size_bytes": 96112199,
     "apk_md5": "c8794e0554240b02fa7dcccbb2ca2420",
     "version_name": "26.08.110",
@@ -117,21 +125,23 @@
     "minimum_version_code": 152
   },
   "woli2_com.woli.farm.im": {
-    "apk_size_bytes": 131144658,
-    "apk_md5": "74570d191b800e3d0269d7c3a9b4bc43",
-    "version_name": "26.12.31",
-    "version_code": 202612310,
+    "app_id": 15,
+    "apk_size_bytes": 131154922,
+    "apk_md5": "ef9ebbebeb620d3d0081766a9dd02c48",
+    "version_name": "26.12.32",
+    "version_code": 202612320,
     "application_id": "com.woli.farm.im",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/15/202612310.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli2-v26.12.31-202612310/woli2_com.woli.farm.im_v26.12.31_202612310.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/15/202612320.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli2-v26.12.32-202612320/woli2_com.woli.farm.im_v26.12.32_202612320.apk"
     ],
     "store_url": "",
-    "release_notes": "### 更新\n\n- 同步最新修改，优化已知问题",
+    "release_notes": "### 更新\n\n- 优化部分信息",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
   "woli_com.woli.farm.im": {
+    "app_id": 6,
     "apk_size_bytes": 221237995,
     "apk_md5": "fa377c5feecc7dfded5a37d94d4b10b6",
     "version_name": "26.08.24",
@@ -147,6 +157,7 @@
     "minimum_version_code": 0
   },
   "woli_com.woli.farm.media": {
+    "app_id": 13,
     "apk_size_bytes": 129797960,
     "apk_md5": "f85760e5a10e10db577c591abbfb6135",
     "version_name": "26.11.28",
@@ -162,6 +173,7 @@
     "minimum_version_code": 0
   },
   "yunxiaohui_com.yunxiaohui.app": {
+    "app_id": 8,
     "apk_size_bytes": 132167546,
     "apk_md5": "018982baa6dc1b76b475972c4a75a6d7",
     "version_name": "26.12.31",
