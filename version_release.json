@@ -1,17 +1,17 @@
 {
   "daima_com.daima.im.ai": {
     "app_id": 1,
-    "apk_size_bytes": 72583043,
-    "apk_md5": "a1edd457d7c46842ae53623db976685c",
-    "version_name": "26.12.09",
-    "version_code": 202612090,
+    "apk_size_bytes": 72358583,
+    "apk_md5": "ea8a3390d64e5e669ff3855a44a448ff",
+    "version_name": "26.12.10",
+    "version_code": 202612100,
     "application_id": "com.daima.im.ai",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/1/202612090.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima-v26.12.09-202612090/daima_com.daima.im.ai_v26.12.09_202612090.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/1/202612100.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima-v26.12.10-202612100/daima_com.daima.im.ai_v26.12.10_202612100.apk"
     ],
     "store_url": "",
-    "release_notes": "1. 移除「我的权益」「剪辑师」「拓客」功能，精简应用。\n2. 在「关于我们」页面新增联系客服入口。\n3. 隐藏「我的」页面 Token 菜单。\n4. 新增聊天语音转文字功能。\n5. 优化聊天会话缓存机制。\n6. 优化会议原声播放界面及样式。\n7. 新增聊天消息两分钟内撤回功能。\n8. 支持撤回文字消息后重新编辑，优化撤回提示样式。\n9. 接入五大手机厂商消息推送功能。\n10. 优化多渠道推送配置及设备推送标识管理。\n11. 新增「我的积分」入口，支持积分余额及明细查询。\n12. 新增微信充值积分功能。\n13. 新增算力月包购买及订单状态查询功能。\n14. 修复华为推送及多渠道隐私授权相关构建问题。\n15. 优化版本号自动生成及多渠道打包机制。",
+    "release_notes": "- 修复通话群被挤出的问题\n- 修复会议通话结束后仍然收到会议通话通知的问题",
     "minimum_version_name": "26.08.5",
     "minimum_version_code": 202608050
   },
