@@ -17,17 +17,17 @@
   },
   "daimaos_com.dm.nxnos": {
     "app_id": 11,
-    "apk_size_bytes": 131454206,
-    "apk_md5": "2aaa3097a1f56735ec57125efc2274d6",
-    "version_name": "26.12.31",
-    "version_code": 202612310,
+    "apk_size_bytes": 131457555,
+    "apk_md5": "1681536d5593d920c956cf8017db6796",
+    "version_name": "26.12.40",
+    "version_code": 202612400,
     "application_id": "com.dm.nxnos",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/11/202612310.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos-v26.12.31-202612310/daimaos_com.dm.nxnos_v26.12.31_202612310.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/11/202612400.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos-v26.12.40-202612400/daimaos_com.dm.nxnos_v26.12.40_202612400.apk"
     ],
     "store_url": "",
-    "release_notes": "### 更新日志\n\n- 修复一些场景出现模型请求错误的情况。\n- 数字人回复效果优化。\n- 剪辑师提取视频文案时支持自动纠错。\n- 新增来电提醒设置入口，方便调整通知方式",
+    "release_notes": "### 更新日志\n\n- 个人中心新增数字身份，支持查看和复制。\n- 智能体新增任务清单，实时展示执行进度。\n- 文章和视频支持一键发布到多个平台。\n- 优化模型配置、切换和智能体推荐。\n- 优化长对话体验，修复智能体加载及链接跳转问题。\n- 修复群通话掉线、重复提醒和闪退问题",
     "minimum_version_name": "26.11.25",
     "minimum_version_code": 202611250
   },
