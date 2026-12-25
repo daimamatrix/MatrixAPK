@@ -126,17 +126,17 @@
   },
   "woli2_com.woli.farm.im": {
     "app_id": 15,
-    "apk_size_bytes": 131154922,
-    "apk_md5": "ef9ebbebeb620d3d0081766a9dd02c48",
-    "version_name": "26.12.32",
-    "version_code": 202612320,
+    "apk_size_bytes": 131320887,
+    "apk_md5": "831113d9d04296d43b6870af48e14ea7",
+    "version_name": "26.12.40",
+    "version_code": 202612400,
     "application_id": "com.woli.farm.im",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/15/202612320.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli2-v26.12.32-202612320/woli2_com.woli.farm.im_v26.12.32_202612320.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/15/202612400.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli2-v26.12.40-202612400/woli2_com.woli.farm.im_v26.12.40_202612400.apk"
     ],
     "store_url": "",
-    "release_notes": "### 更新\n\n- 优化部分信息",
+    "release_notes": "### 更新\n\n- 个人中心新增数字身份，支持查看和复制。\n- 智能体新增任务清单，实时展示执行进度。\n- 文章和视频支持一键发布到多个平台。\n- 优化模型配置、切换和智能体推荐。\n- 优化长对话体验，修复数字人加载及链接跳转问题。\n- 修复群通话掉线、重复提醒和闪退问题",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
