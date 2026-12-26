@@ -15,6 +15,22 @@
     "minimum_version_name": "26.08.5",
     "minimum_version_code": 202608050
   },
+  "daimaos01_com.dm.nxnos": {
+    "app_id": 16,
+    "apk_size_bytes": 131457055,
+    "apk_md5": "2cc4ed1c123498261bbc41d0f35c5e26",
+    "version_name": "26.12.43",
+    "version_code": 202612430,
+    "application_id": "com.dm.nxnos",
+    "download_urls": [
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/16/202612430.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos01-v26.12.43-202612430/daimaos01_com.dm.nxnos_v26.12.43_202612430.apk"
+    ],
+    "store_url": "",
+    "release_notes": "### 更新\n- 升级测试渠道版本。",
+    "minimum_version_name": "",
+    "minimum_version_code": 0
+  },
   "daimaos_com.dm.nxnos": {
     "app_id": 11,
     "apk_size_bytes": 131457555,
@@ -153,22 +169,6 @@
     ],
     "store_url": "",
     "release_notes": "## 更新日志\n\n- 新增聊天语音听写功能，可将说话内容实时转换为文字并直接编辑发送，最长支持3分钟。\n- 聊天“+”菜单增加“同声传译”，支持中文、英语、日语双向翻译。\n- 新增会话置顶功能，长按会话即可置顶或取消置顶。\n- 优化“按住说话转文字”体验，录音过程中即可实时查看识别结果。\n- 发起聊天时支持通过手机号搜索用户。\n- 群聊邀请页面新增员工推荐和员工搜索。\n- 通讯录增加服务号功能\n- 修正音视频通话状态文案，使取消、拒绝和结束状态更加清晰。\n- 修复若干已知问题，提升应用稳定性和使用体验。",
-    "minimum_version_name": "",
-    "minimum_version_code": 0
-  },
-  "woli_com.woli.farm.media": {
-    "app_id": 13,
-    "apk_size_bytes": 129797960,
-    "apk_md5": "f85760e5a10e10db577c591abbfb6135",
-    "version_name": "26.11.28",
-    "version_code": 202611260,
-    "application_id": "com.woli.farm.media",
-    "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/13/202611260.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/woli-v26.11.28-202611260/woli_com.woli.farm.media_v26.11.28_202611260.apk"
-    ],
-    "store_url": "",
-    "release_notes": "###更新\n\n-首次发布，欢迎体验",
     "minimum_version_name": "",
     "minimum_version_code": 0
   },
