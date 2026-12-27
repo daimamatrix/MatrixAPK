@@ -33,14 +33,14 @@
   },
   "daimaos02_com.dm.nxnos": {
     "app_id": 17,
-    "apk_size_bytes": 131457027,
-    "apk_md5": "023177624ba0eaea60f06a16be6dfbd7",
-    "version_name": "26.12.48",
-    "version_code": 202612480,
+    "apk_size_bytes": 131457035,
+    "apk_md5": "a11794a05ae2e5e33b302849d536e373",
+    "version_name": "26.12.49",
+    "version_code": 202612490,
     "application_id": "com.dm.nxnos",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/17/202612480.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos02-v26.12.48-202612480/daimaos02_com.dm.nxnos_v26.12.48_202612480.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/17/202612490.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daimaos02-v26.12.49-202612490/daimaos02_com.dm.nxnos_v26.12.49_202612490.apk"
     ],
     "store_url": "",
     "release_notes": "### 更新\n- 升级应用版本。",
