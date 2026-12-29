@@ -1,4 +1,20 @@
 {
+  "daima01_com.daima.im.ai": {
+    "app_id": 18,
+    "apk_size_bytes": 72668923,
+    "apk_md5": "d1a6c77c9940ce0bf755bf3454554d4f",
+    "version_name": "26.12.11",
+    "version_code": 202612110,
+    "application_id": "com.daima.im.ai",
+    "download_urls": [
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/18/202612110.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima01-v26.12.11-202612110/daima01_com.daima.im.ai_v26.12.11_202612110.apk"
+    ],
+    "store_url": "",
+    "release_notes": "### 更新\n- 新增呆马测试版首发。",
+    "minimum_version_name": "",
+    "minimum_version_code": 0
+  },
   "daima_com.daima.im.ai": {
     "app_id": 1,
     "apk_size_bytes": 72668907,
