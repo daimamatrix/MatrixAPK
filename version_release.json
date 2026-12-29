@@ -1,17 +1,17 @@
 {
   "daima_com.daima.im.ai": {
     "app_id": 1,
-    "apk_size_bytes": 72358583,
-    "apk_md5": "ea8a3390d64e5e669ff3855a44a448ff",
-    "version_name": "26.12.10",
-    "version_code": 202612100,
+    "apk_size_bytes": 72668907,
+    "apk_md5": "07967ff8d9ec7611901bf84fd660aa15",
+    "version_name": "26.12.11",
+    "version_code": 202612110,
     "application_id": "com.daima.im.ai",
     "download_urls": [
-      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/1/202612100.apk",
-      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima-v26.12.10-202612100/daima_com.daima.im.ai_v26.12.10_202612100.apk"
+      "https://dmchatapp.daima.mobi:10830/oss/dmchat/uploads/app_update/1/202612110.apk",
+      "https://github.com/daimamatrix/MatrixAPK/releases/download/daima-v26.12.11-202612110/daima_com.daima.im.ai_v26.12.11_202612110.apk"
     ],
     "store_url": "",
-    "release_notes": "- 修复通话群被挤出的问题\n- 修复会议通话结束后仍然收到会议通话通知的问题",
+    "release_notes": "1. 新增本地通讯录同步、联系人搜索及好友邀请功能。\n  2. 新增服务号跨分类搜索和搜索历史。\n  3. 支持离线通知显示好友昵称及群名称，可自主设置通知隐私。\n  4. 优化智能体聊天界面、任务进度展示及消息加载性能。\n  5. 优化妙记录音来电暂停、断网补转写及智能纪要生成体验。\n  6. 优化聊天消息发送及设备验证重试机制。\n  7. 修复群通话异常掉线、重复提醒及挂断闪退等问题，提升应用稳定性。",
     "minimum_version_name": "26.08.5",
     "minimum_version_code": 202608050
   },
